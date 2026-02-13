@@ -1,0 +1,145 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" version="29.3.8">
+  <diagram name="Página-1" id="vIgN1kh0Sjk772UjmAA2">
+    <mxGraphModel dx="872" dy="511" grid="1" gridSize="10" guides="1" tooltips="1" connect="0" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Cliente&amp;nbsp;&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="160" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;- id Cliente&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;- nome&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&amp;nbsp;- email&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;- telefone&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;- documento&amp;nbsp;&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="160" x="40" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;+ cadastrar()&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;+ atualizar()&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;+ remover()&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="40" y="228" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Reserva&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="160" x="400" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;div&gt;- id Reserva&lt;/div&gt;&lt;div&gt;- data Reserva&lt;/div&gt;&lt;div&gt;- data Entrada&lt;/div&gt;&lt;div&gt;- data Saída&amp;nbsp;&lt;/div&gt;&lt;div&gt;- status&lt;/div&gt;&lt;div&gt;&amp;nbsp;- Quantidade Hospedes&amp;nbsp;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="160" x="400" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;div&gt;+ criar Reserva()&lt;/div&gt;&lt;div&gt;+ cancelar()&lt;/div&gt;&lt;div&gt;+ confirmar()&lt;/div&gt;&lt;div&gt;+ alterar Data()&amp;nbsp;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="400" y="228" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Quarto&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="160" x="730" y="36.5" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;div&gt;- Id Quarto&lt;/div&gt;&lt;div&gt;- Número&amp;nbsp;&lt;/div&gt;&lt;div&gt;- Tipo&lt;/div&gt;&lt;div&gt;- Preço Por Noite&amp;nbsp;&lt;/div&gt;&lt;div&gt;- Status&amp;nbsp;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="160" x="730" y="74.5" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;div&gt;+ Verificar Disponiblidade()&lt;/div&gt;&lt;div&gt;+ Alterar Status()&amp;nbsp;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="160" x="730" y="224.5" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Estadia" vertex="1">
+          <mxGeometry height="40" width="160" x="400" y="337" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;-&amp;nbsp;&lt;/span&gt;Id Estadia&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;|&lt;/div&gt;&lt;div&gt;- CheckIn&lt;/div&gt;&lt;div&gt;- CheckOut&lt;/div&gt;&lt;div&gt;- Valor Total&lt;/div&gt;&lt;div&gt;- Status&amp;nbsp;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="160" x="400" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;div&gt;+ Realizar CheckIn()|&lt;/div&gt;&lt;div&gt;+ Realizar CheckOut()|&lt;/div&gt;&lt;div&gt;+ CalcularTotal()&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="400" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Pagamento" vertex="1">
+          <mxGeometry height="40" width="160" x="730" y="337" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;div&gt;- Id Pagamento&amp;nbsp; |&lt;/div&gt;&lt;div&gt;- Data Pagamento&lt;/div&gt;&lt;div&gt;- Valor&lt;/div&gt;&lt;div&gt;- Método&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;- Status&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="152" width="160" x="730" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;div&gt;+ pagar()&lt;/div&gt;&lt;div&gt;+ estornar()&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ confirmar()&amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="730" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Serviço" vertex="1">
+          <mxGeometry height="40" width="160" x="400" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;div&gt;- Id Serviço&lt;/div&gt;&lt;div&gt;- nome&lt;/div&gt;&lt;div&gt;- Descrição&lt;/div&gt;&lt;div&gt;- Preço&amp;nbsp;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="160" x="400" y="718" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;div&gt;+ adicionar()&lt;/div&gt;&lt;div&gt;+ remover()&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="52" width="160" x="400" y="868" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Funcionário" vertex="1">
+          <mxGeometry height="40" width="160" x="30" y="337" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;div&gt;- Id Funcionário&lt;/div&gt;&lt;div&gt;- Nome&lt;/div&gt;&lt;div&gt;- Cargo&lt;/div&gt;&lt;div&gt;- Login&lt;/div&gt;&lt;div&gt;- Senha&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="160" x="30" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-53" edge="1" parent="1" source="IpiRY-9Qd2J6LVObi6Qy-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="IpiRY-9Qd2J6LVObi6Qy-26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;div&gt;+ Autenticar()&lt;/div&gt;&lt;div&gt;+ Registrar CheckIn()&lt;/div&gt;&lt;div&gt;+ Registrar CheckOut()&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43" width="160" x="31" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Fatura" vertex="1">
+          <mxGeometry height="40" width="160" x="30" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;div&gt;- Id Fatura&lt;/div&gt;&lt;div&gt;- Data Emissão&lt;/div&gt;&lt;div&gt;- Valor Total&lt;/div&gt;&lt;div&gt;- Detalhes&amp;nbsp;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="160" x="30" y="718" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;div&gt;+ Gerar Fatura()&lt;/div&gt;&lt;div&gt;+ Imprimir()&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="52" width="160" x="30" y="868" as="geometry" />
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-32" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="170" as="sourcePoint" />
+            <mxPoint x="398" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-36" connectable="0" parent="IpiRY-9Qd2J6LVObi6Qy-32" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1 -&amp;gt; 0 ..*" vertex="1">
+          <mxGeometry relative="1" x="-0.5152" y="-3" as="geometry">
+            <mxPoint x="52" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-35" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=-0.012;entryY=0.637;entryDx=0;entryDy=0;entryPerimeter=0;" target="IpiRY-9Qd2J6LVObi6Qy-12" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="170" as="sourcePoint" />
+            <mxPoint x="720" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-37" connectable="0" parent="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1 -&amp;gt; 1" vertex="1">
+          <mxGeometry x="650" y="140" as="geometry">
+            <mxPoint y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-39" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=-0.012;entryY=0.637;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="562" y="460" as="sourcePoint" />
+            <mxPoint x="730" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-41" connectable="0" parent="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1 -&amp;gt; 1 ..*" vertex="1">
+          <mxGeometry x="670" y="410" as="geometry">
+            <mxPoint x="-22" y="33" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-43" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=1.006;entryY=0.56;entryDx=0;entryDy=0;entryPerimeter=0;" target="IpiRY-9Qd2J6LVObi6Qy-24" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="397" y="460" as="sourcePoint" />
+            <mxPoint x="210" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-44" connectable="0" parent="IpiRY-9Qd2J6LVObi6Qy-43" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="0..*" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-52" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=-0.012;entryY=0.493;entryDx=0;entryDy=0;entryPerimeter=0;" target="IpiRY-9Qd2J6LVObi6Qy-21" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="191" y="792.5" as="sourcePoint" />
+            <mxPoint x="359" y="792.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-57" connectable="0" parent="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1 -&amp;gt; 0 ..*" vertex="1">
+          <mxGeometry x="140" y="610" as="geometry">
+            <mxPoint x="-5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IpiRY-9Qd2J6LVObi6Qy-58" connectable="0" parent="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1 -&amp;gt; 1" vertex="1">
+          <mxGeometry x="290" y="760" as="geometry">
+            <mxPoint x="-6" y="20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
